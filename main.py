@@ -5,7 +5,7 @@ Saturday 28 November 2026 to $MAKEFUN_OUTPUT_DIR/entry.png.
 The image (1024x1024 JPEG, a "front page" of eight headline cards) is
 rendered deterministically with Pillow from the fixed story list in
 render.py when Pillow is importable; otherwise the repository's
-news-2026-11-27.jpg (produced by exactly that render) is written out
+news-2026-11-28.jpg (produced by exactly that render) is written out
 byte-identically. Both paths are deterministic: two runs produce identical
 files. No network, no external API keys, standard library plus optional
 Pillow. Run: python3 main.py
@@ -34,7 +34,7 @@ def main():
     dest = os.path.join(out_dir, "entry.png")
     if not render_with_pillow(dest):
         import shutil
-        shutil.copyfile(os.path.join(HERE, "news-2026-11-27.jpg"), dest)
+        shutil.copyfile(os.path.join(HERE, "news-2026-11-28.jpg"), dest)
     print("wrote", dest, os.path.getsize(dest), "bytes")
 
 
